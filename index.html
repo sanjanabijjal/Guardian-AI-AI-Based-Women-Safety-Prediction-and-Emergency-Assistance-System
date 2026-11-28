@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Guardian AI</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <script type="module" src="app.js"></script>
+</head>
+
+<body>
+
+<h1>🛡 Guardian AI</h1>
+
+<button id="loginBtn">Login with Google</button>
+
+<div id="app" class="hidden">
+
+  <!-- NAVIGATION -->
+  <div class="nav">
+    <button onclick="showMain()">🏠 Home</button>
+    <button onclick="showDashboard()">👤 Dashboard</button>
+    <button onclick="toggleChat()">💬 Chat</button>
+  </div>
+
+  <!-- MAIN SCREEN -->
+  <div id="main">
+
+    <div id="map"></div>
+
+    <div class="controls">
+      <button class="sos" onclick="sendSOS()">🚨 SOS</button>
+      <button onclick="callEmergency()">🚓 Emergency</button>
+      <button onclick="startTracking()">📍 Track</button>
+      <button onclick="setDemoLocation()">🧪 Test</button>
+      <button onclick="fakeCall()">📞 Fake Call</button>
+    </div>
+
+    <!-- MODE SELECT -->
+    <select id="mode" onchange="handleModeChange()">
+  <option>Walking</option>
+  <option>Cab</option>
+  <option>Own Vehicle</option>
+</select>
+
+<div id="cabDetails" style="display:none;">
+  <input id="cabNumber" placeholder="Cab Number Plate" />
+  <input id="driverPhone" placeholder="Driver Phone Number" />
+  <button onclick="saveCabDetails()">Save</button>
+
+  <div id="cabHistory"></div>
+</div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard" class="hidden">
+    <h2>👤 User Dashboard</h2>
+
+    <p id="userInfo"></p>
+
+    <h3>Emergency Contacts</h3>
+    <input id="contactInput" placeholder="Enter number"/>
+    <button onclick="addContact()">Add</button>
+
+    <div id="contacts"></div>
+  </div>
+
+  <!-- CHAT -->
+  <div id="chatSection" class="hidden">
+    <h3>AI Assistant</h3>
+
+    <input id="chatInput" placeholder="Ask anything..." />
+    <button onclick="sendMessage()">Send</button>
+
+    <div id="chatBox"></div>
+  </div>
+
+</div>
+
+<!-- VOICE SELECT (ONLY ONE, NOT DUPLICATED) -->
+<div style="margin-top:10px;">
+  <select id="voiceSelect">
+    <option value="male">Male Voice</option>
+    <option value="female">Female Voice</option>
+  </select>
+</div>
+
+</body>
+</html>

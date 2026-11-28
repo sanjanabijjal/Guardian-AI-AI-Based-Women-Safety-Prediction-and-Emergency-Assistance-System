@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI';
+  background: #f8fafc;
+  color: #334155;
+  text-align: center;
+  margin: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  color: #7c3aed;
+  margin-top: 10px;
+}
+
+/* NAV BAR */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #c4b5fd, #a5b4fc);
+  color: #1e293b;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.sos {
+  background: #fda4af;
+}
+
+/* MAP */
+#map {
+  height: 300px;
+  margin: 10px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px;
+}
+
+/* DASHBOARD */
+#dashboard {
+  background: #e0e7ff;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 16px;
+}
+
+/* CHAT */
+#chatSection {
+  background: #f1f5f9;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 16px;
+}
+
+#chatBox {
+  height: 140px;
+  overflow-y: auto;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+/* STATUS */
+#status {
+  margin-top: 10px;
+  font-weight: bold;
+}
